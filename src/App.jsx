@@ -8,7 +8,7 @@ import AppLayout from './pages/AppLayout';
 import Login from './pages/Login';
 import Citylist from './components/Citylist';
 import CountryList from './components/CountryList';
-import City from './components/city';
+import City from './components/City';
 import Form from './components/Form';
 import { CitiesProvider } from './contexts/CitiesContext';
 import About from './pages/About';
