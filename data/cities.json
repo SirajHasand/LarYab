@@ -1,0 +1,325 @@
+
+{
+  "cities": [
+    {
+      "cityName": "Kabul",
+      "country": "Afghanistan",
+      "emoji": "🇦🇫",
+      "date": "2025-09-01T09:00:00.000Z",
+      "notes": "Capital city of Afghanistan",
+      "position": { "lat": 34.5553, "lng": 69.2075 },
+      "id": 1
+    },
+    {
+      "cityName": "Kandahar",
+      "country": "Afghanistan",
+      "emoji": "🇦🇫",
+      "date": "2025-09-02T14:00:00.000Z",
+      "notes": "Historic trade center",
+      "position": { "lat": 31.6289, "lng": 65.7372 },
+      "id": 2
+    },
+    {
+      "cityName": "Herat",
+      "country": "Afghanistan",
+      "emoji": "🇦🇫",
+      "date": "2025-09-03T11:30:00.000Z",
+      "notes": "Known for its ancient citadel",
+      "position": { "lat": 34.3529, "lng": 62.2040 },
+      "id": 3
+    },
+    {
+      "cityName": "Mazar-i-Sharif",
+      "country": "Afghanistan",
+      "emoji": "🇦🇫",
+      "date": "2025-09-04T12:15:00.000Z",
+      "notes": "Famous for the Blue Mosque",
+      "position": { "lat": 36.7090, "lng": 67.1109 },
+      "id": 4
+    },
+    {
+      "cityName": "Jalalabad",
+      "country": "Afghanistan",
+      "emoji": "🇦🇫",
+      "date": "2025-09-05T08:45:00.000Z",
+      "notes": "Known for gardens and orchards",
+      "position": { "lat": 34.4342, "lng": 70.4478 },
+      "id": 5
+    },
+    {
+      "cityName": "Ghazni",
+      "country": "Afghanistan",
+      "emoji": "🇦🇫",
+      "date": "2025-09-06T09:00:00.000Z",
+      "notes": "Historic city with ancient minarets",
+      "position": { "lat": 33.5539, "lng": 68.4200 },
+      "id": 6
+    },
+    {
+      "cityName": "Kunduz",
+      "country": "Afghanistan",
+      "emoji": "🇦🇫",
+      "date": "2025-09-07T10:00:00.000Z",
+      "notes": "Strategic city in northern Afghanistan",
+      "position": { "lat": 36.7286, "lng": 68.8681 },
+      "id": 7
+    },
+    {
+      "cityName": "Badakhshan",
+      "country": "Afghanistan",
+      "emoji": "🇦🇫",
+      "date": "2025-09-08T11:00:00.000Z",
+      "notes": "Mountainous region with stunning views",
+      "position": { "lat": 36.7280, "lng": 71.6114 },
+      "id": 8
+    },
+    {
+      "cityName": "Paktia",
+      "country": "Afghanistan",
+      "emoji": "🇦🇫",
+      "date": "2025-09-09T12:00:00.000Z",
+      "notes": "Beautiful valleys and mountains",
+      "position": { "lat": 33.7062, "lng": 69.3831 },
+      "id": 9
+    },
+    {
+      "cityName": "Bamyan",
+      "country": "Afghanistan",
+      "emoji": "🇦🇫",
+      "date": "2025-09-10T13:00:00.000Z",
+      "notes": "Famous for the Buddhas of Bamiyan",
+      "position": { "lat": 34.8216, "lng": 67.8273 },
+      "id": 10
+    },
+
+    {
+      "cityName": "Dubai",
+      "country": "UAE",
+      "emoji": "🇦🇪",
+      "date": "2025-09-11T15:00:00.000Z",
+      "notes": "Modern architecture and luxury lifestyle",
+      "position": { "lat": 25.276987, "lng": 55.296249 },
+      "id": 11
+    },
+    {
+      "cityName": "Abu Dhabi",
+      "country": "UAE",
+      "emoji": "🇦🇪",
+      "date": "2025-09-12T10:30:00.000Z",
+      "notes": "Capital of UAE",
+      "position": { "lat": 24.4539, "lng": 54.3773 },
+      "id": 12
+    },
+    {
+      "cityName": "Sharjah",
+      "country": "UAE",
+      "emoji": "🇦🇪",
+      "date": "2025-09-13T11:45:00.000Z",
+      "notes": "Cultural capital of UAE",
+      "position": { "lat": 25.3463, "lng": 55.4209 },
+      "id": 13
+    },
+    {
+      "cityName": "Ajman",
+      "country": "UAE",
+      "emoji": "🇦🇪",
+      "date": "2025-09-14T14:15:00.000Z",
+      "notes": "Small but vibrant emirate",
+      "position": { "lat": 25.4052, "lng": 55.5136 },
+      "id": 14
+    },
+    {
+      "cityName": "Fujairah",
+      "country": "UAE",
+      "emoji": "🇦🇪",
+      "date": "2025-09-15T16:30:00.000Z",
+      "notes": "Known for beaches and mountains",
+      "position": { "lat": 25.1288, "lng": 56.3265 },
+      "id": 15
+    },
+
+    {
+      "cityName": "London",
+      "country": "UK",
+      "emoji": "🇬🇧",
+      "date": "2025-09-16T17:30:00.000Z",
+      "notes": "Home of Big Ben and the London Eye",
+      "position": { "lat": 51.5072, "lng": -0.1276 },
+      "id": 16
+    },
+    {
+      "cityName": "Manchester",
+      "country": "UK",
+      "emoji": "🇬🇧",
+      "date": "2025-09-17T18:30:00.000Z",
+      "notes": "Famous for football and industry",
+      "position": { "lat": 53.4808, "lng": -2.2426 },
+      "id": 17
+    },
+    {
+      "cityName": "Birmingham",
+      "country": "UK",
+      "emoji": "🇬🇧",
+      "date": "2025-09-18T19:00:00.000Z",
+      "notes": "Second largest city in UK",
+      "position": { "lat": 52.4862, "lng": -1.8904 },
+      "id": 18
+    },
+    {
+      "cityName": "Edinburgh",
+      "country": "UK",
+      "emoji": "🇬🇧",
+      "date": "2025-09-19T20:00:00.000Z",
+      "notes": "Capital of Scotland",
+      "position": { "lat": 55.9533, "lng": -3.1883 },
+      "id": 19
+    },
+    {
+      "cityName": "Liverpool",
+      "country": "UK",
+      "emoji": "🇬🇧",
+      "date": "2025-09-20T21:00:00.000Z",
+      "notes": "Famous for The Beatles and football",
+      "position": { "lat": 53.4084, "lng": -2.9916 },
+      "id": 20
+    },
+
+    {
+      "cityName": "New York",
+      "country": "US",
+      "emoji": "🇺🇸",
+      "date": "2025-09-21T09:45:00.000Z",
+      "notes": "The city that never sleeps",
+      "position": { "lat": 40.7128, "lng": -74.0060 },
+      "id": 21
+    },
+    {
+      "cityName": "Los Angeles",
+      "country": "US",
+      "emoji": "🇺🇸",
+      "date": "2025-09-22T08:00:00.000Z",
+      "notes": "Hollywood and entertainment hub",
+      "position": { "lat": 34.0522, "lng": -118.2437 },
+      "id": 22
+    },
+    {
+      "cityName": "Chicago",
+      "country": "US",
+      "emoji": "🇺🇸",
+      "date": "2025-09-23T10:15:00.000Z",
+      "notes": "Known for architecture and deep-dish pizza",
+      "position": { "lat": 41.8781, "lng": -87.6298 },
+      "id": 23
+    },
+    {
+      "cityName": "San Francisco",
+      "country": "US",
+      "emoji": "🇺🇸",
+      "date": "2025-09-24T11:45:00.000Z",
+      "notes": "Golden Gate Bridge and tech hub",
+      "position": { "lat": 37.7749, "lng": -122.4194 },
+      "id": 24
+    },
+    {
+      "cityName": "Miami",
+      "country": "US",
+      "emoji": "🇺🇸",
+      "date": "2025-09-25T14:20:00.000Z",
+      "notes": "Beaches and nightlife",
+      "position": { "lat": 25.7617, "lng": -80.1918 },
+      "id": 25
+    },
+
+    {
+      "cityName": "Paris",
+      "country": "France",
+      "emoji": "🇫🇷",
+      "date": "2025-09-26T13:15:00.000Z",
+      "notes": "City of love and the Eiffel Tower",
+      "position": { "lat": 48.8566, "lng": 2.3522 },
+      "id": 26
+    },
+    {
+      "cityName": "Marseille",
+      "country": "France",
+      "emoji": "🇫🇷",
+      "date": "2025-09-27T12:45:00.000Z",
+      "notes": "Port city in southern France",
+      "position": { "lat": 43.2965, "lng": 5.3698 },
+      "id": 27
+    },
+    {
+      "cityName": "Lyon",
+      "country": "France",
+      "emoji": "🇫🇷",
+      "date": "2025-09-28T10:30:00.000Z",
+      "notes": "Known for cuisine and history",
+      "position": { "lat": 45.7640, "lng": 4.8357 },
+      "id": 28
+    },
+    {
+      "cityName": "Nice",
+      "country": "France",
+      "emoji": "🇫🇷",
+      "date": "2025-09-29T15:30:00.000Z",
+      "notes": "Beautiful Mediterranean city",
+      "position": { "lat": 43.7102, "lng": 7.2620 },
+      "id": 29
+    },
+    {
+      "cityName": "Toulouse",
+      "country": "France",
+      "emoji": "🇫🇷",
+      "date": "2025-09-30T16:00:00.000Z",
+      "notes": "Famous for aerospace industry",
+      "position": { "lat": 43.6047, "lng": 1.4442 },
+      "id": 30
+    },
+
+    {
+      "cityName": "Tokyo",
+      "country": "Japan",
+      "emoji": "🇯🇵",
+      "date": "2025-10-01T07:30:00.000Z",
+      "notes": "World’s most populous metropolis",
+      "position": { "lat": 35.6762, "lng": 139.6503 },
+      "id": 31
+    },
+    {
+      "cityName": "Osaka",
+      "country": "Japan",
+      "emoji": "🇯🇵",
+      "date": "2025-10-02T08:00:00.000Z",
+      "notes": "Famous for food and nightlife",
+      "position": { "lat": 34.6937, "lng": 135.5023 },
+      "id": 32
+    },
+    {
+      "cityName": "Kyoto",
+      "country": "Japan",
+      "emoji": "🇯🇵",
+      "date": "2025-10-03T09:00:00.000Z",
+      "notes": "Historic temples and shrines",
+      "position": { "lat": 35.0116, "lng": 135.7681 },
+      "id": 33
+    },
+    {
+      "cityName": "Nagoya",
+      "country": "Japan",
+      "emoji": "🇯🇵",
+      "date": "2025-10-04T10:30:00.000Z",
+      "notes": "Major port and industrial hub",
+      "position": { "lat": 35.1815, "lng": 136.9066 },
+      "id": 34
+    },
+    {
+      "cityName": "Sapporo",
+      "country": "Japan",
+      "emoji": "🇯🇵",
+      "date": "2025-10-05T11:45:00.000Z",
+      "notes": "Famous for snow festival and beer",
+      "position": { "lat": 43.0621, "lng": 141.3544 },
+      "id": 35
+    }
+  ]
+}
